@@ -1,6 +1,6 @@
 from typing import Any
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class ContextItem(BaseModel):
@@ -34,13 +34,6 @@ class ContextItem(BaseModel):
         default_factory=dict,
         description="Additional structured information.",
     )
-
-    @field_validator("content")
-    @classmethod
-    def validate_content(cls, value: str) -> str:
-        if not value:
-            raise ValueError("Context content cannot be empty.")
-        return value
 
 
 class ContextOptimizationRequest(BaseModel):

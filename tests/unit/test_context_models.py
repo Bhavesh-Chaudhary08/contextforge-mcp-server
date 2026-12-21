@@ -29,6 +29,11 @@ def test_context_item_rejects_empty_content():
         ContextItem(content="")
 
 
+def test_context_item_validator_rejects_whitespace_content():
+    with pytest.raises(ValidationError):
+        ContextItem(content="   ")
+
+
 def test_context_item_rejects_invalid_priority():
     with pytest.raises(ValidationError):
         ContextItem(content="Test content", priority=10)
