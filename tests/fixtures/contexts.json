@@ -1,0 +1,46 @@
+{
+  "task": "Build an async FastAPI backend with PostgreSQL for storage",
+  "items": [
+    {
+      "id": "sys-1",
+      "content": "You are a senior backend engineer.",
+      "role": "system"
+    },
+    {
+      "content": "Use FastAPI for the backend.",
+      "role": "task"
+    },
+    {
+      "content": "FastAPI should be used to implement the backend.",
+      "role": "general"
+    },
+    {
+      "content": "Use PostgreSQL for storage.",
+      "role": "task"
+    },
+    {
+      "content": "Do not store secrets in logs.",
+      "role": "mandatory"
+    },
+    {
+      "content": "Use Python 3.12 for the backend.",
+      "role": "task"
+    },
+    {
+      "content": "Never commit secrets to the repository.",
+      "role": "mandatory"
+    },
+    {
+      "content": "Use Python 3.12 for the backend.",
+      "role": "general"
+    },
+    {
+      "content": "The weather was nice during the sprint demo.",
+      "role": "history"
+    },
+    {
+      "content": "At most 100 tokens per summary.",
+      "role": "mandatory"
+    }
+  ]
+}
